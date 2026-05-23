@@ -6,7 +6,8 @@ A collection of interview prompts designed for an AI to interview you on each en
 
 1. Copy the content of one of the prompt files (e.g. `junior-backend-engineer.md`).
 2. Paste it into an AI chat (e.g. ChatGPT, Claude, etc.).
-3. The AI will begin interviewing you for that role. Answer each question honestly and to the best of your ability.
+3. Attach your resume so the AI can tailor questions to your experience.
+4. The AI will begin interviewing you for that role. Answer each question honestly and to the best of your ability.
 
 ## Rules for the Interviewee
 
