@@ -15,6 +15,7 @@ A collection of interview prompts designed for an AI to interview you on each en
 - **Don't make things up** — If you don't know something, say so. The AI is instructed to note gaps in knowledge as areas for improvement.
 - **Don't ask the AI for answers** — The AI is the interviewer, not your tutor during the session. Let it guide the conversation.
 - **Take it seriously** — Treat it like a real interview. Your answers determine the quality of the feedback you'll receive.
+- **Time commitment** — Each interview takes approximately 30–45 minutes. Set aside enough uninterrupted time to complete it.
 
 ## Included Prompts
 
