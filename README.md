@@ -32,3 +32,7 @@ Contributions are welcome! You can:
 - **Fix typos or formatting** — keep prompts clean and consistent.
 
 To contribute, open a pull request with your changes.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
